@@ -1,0 +1,13 @@
+# Core dubbing pipeline
+yt-dlp                  # YouTube downloader
+faster-whisper          # Fast Whisper inference (transcription + translation)
+edge-tts                # Microsoft neural TTS (free, no API key needed)
+
+# Optional: GPU acceleration for faster-whisper
+# torch                 # uncomment if you have CUDA GPU
+
+# Optional: background music separation (--keep-bgm flag)
+# demucs                # uncomment to enable BGM preservation
+
+# Web frontend
+gradio
